@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#0d1b2a">
+  <title>Custom Radio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="header">
+    <span id="title">Custom Radio</span>
+    <span id="tab-badge">Top</span>
+  </header>
+
+  <div id="tabs">
+    <button class="tab active" data-tab="top">Top</button>
+    <button class="tab" data-tab="india">India</button>
+    <button class="tab" data-tab="favs">Favs</button>
+    <button class="tab" data-tab="search">Search</button>
+  </div>
+
+  <div id="search-bar" class="hidden">
+    <input id="search-input" type="text" placeholder="Type station name..." />
+  </div>
+
+  <main id="content">
+    <div id="status-msg" class="msg">Loading stations...</div>
+    <ul id="station-list"></ul>
+  </main>
+
+  <div id="player-bar">
+    <div id="now-playing">Stopped</div>
+    <div id="player-state">Ready</div>
+  </div>
+
+  <footer id="softkeys">
+    <span id="soft-left">Fav</span>
+    <span id="soft-center">PLAY</span>
+    <span id="soft-right">Tab</span>
+  </footer>
+
+  <audio id="audio" preload="none" mozaudiochannel="content"></audio>
+  <script src="app.js"></script>
+</body>
+</html>

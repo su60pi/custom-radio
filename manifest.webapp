@@ -1,0 +1,33 @@
+{
+  "version": "1.0.0",
+  "name": "Custom Radio",
+  "description": "Fast, reliable internet radio for KaiOS with automatic server fallback and favorites.",
+  "type": "privileged",
+  "launch_path": "/index.html",
+  "icons": {
+    "56": "/icons/icon56.png",
+    "112": "/icons/icon112.png"
+  },
+  "developer": {
+    "name": "su60pi",
+    "url": "https://github.com/su60pi"
+  },
+  "permissions": {
+    "systemXHR": {
+      "description": "Required to load radio stations from the API"
+    },
+    "audio-channel-content": {
+      "description": "Required to play radio audio in background"
+    },
+    "mobiledata": {},
+    "wifidata": {}
+  },
+  "locales": {
+    "en-US": {
+      "name": "Custom Radio",
+      "subtitle": "Reliable Internet Radio",
+      "description": "Fast, reliable internet radio for KaiOS with automatic server fallback and favorites."
+    }
+  },
+  "default_locale": "en-US"
+}
